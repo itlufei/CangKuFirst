@@ -1,0 +1,11 @@
+D:\Users\Administrator\source\repos\Timer\Timer\bin\Debug\Timer.exe.config
+D:\Users\Administrator\source\repos\Timer\Timer\bin\Debug\Timer.exe
+D:\Users\Administrator\source\repos\Timer\Timer\bin\Debug\Timer.pdb
+D:\Users\Administrator\source\repos\Timer\Timer\obj\Debug\Timer.csproj.AssemblyReference.cache
+D:\Users\Administrator\source\repos\Timer\Timer\obj\Debug\Timer.Properties.Resources.resources
+D:\Users\Administrator\source\repos\Timer\Timer\obj\Debug\Timer.Timer.resources
+D:\Users\Administrator\source\repos\Timer\Timer\obj\Debug\Timer.csproj.GenerateResource.cache
+D:\Users\Administrator\source\repos\Timer\Timer\obj\Debug\Timer.csproj.CoreCompileInputs.cache
+D:\Users\Administrator\source\repos\Timer\Timer\obj\Debug\Timer.exe
+D:\Users\Administrator\source\repos\Timer\Timer\obj\Debug\Timer.pdb
+D:\Users\Administrator\source\repos\Timer\Timer\obj\Debug\Timer.exe.config
